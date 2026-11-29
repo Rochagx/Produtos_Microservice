@@ -1,0 +1,12 @@
+# Build do Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Logs gerados ao rodar a aplicação
+logs/
+*.log
+
+# IDEs e sistema
+.idea/
+*.iml
+.DS_Store
